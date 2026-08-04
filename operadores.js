@@ -81,3 +81,38 @@ console.log(EhTerceiraIdade)
 
 let EhTerceiraIdade = idadeUsuario < idadeDeCorte
 console.log(EhTerceiraIdade)
+
+// And &&
+
+let idade = 17 
+
+let vistoVerificado = true
+
+console.log((idade >= 18) && (vistoVerificado === true))
+
+
+// And (&&) - 100 moedas coletadas e 1 item estrela
+let moedasColetadas = 100
+
+let item = "Estrela"
+
+let resultado = (moedasColetadas === 100) && (item === "Estrela")
+console.log(resultado)
+
+
+// Or (||) - Nosso boneco só pode sair sem chuva ou com guarda-chuva
+
+let tempo = "Sol"
+
+let item = "Guarda-chuva"
+
+let podeSair = (tempo != "Chuva") || (item === "Guarda-chuva")
+
+console.log("Nosso personagem pode sair?" + podeSair)
+
+// Not (!) - Nega uma afirmação
+let tempo = "chuva"
+
+let resultado = tempo === "chuva"
+
+console.log(!!resultado)
